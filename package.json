@@ -37,7 +37,7 @@
 		"@types/jsdom": "30.0.0",
 		"@types/koa": "3.0.3",
 		"@types/koa__cors": "5.0.1",
-		"@types/node": "26.6.10",
+		"@types/node": "26.6.11",
 		"@types/web": "0.0.368",
 		"@types/ws": "8.18.2",
 		"esbuild": "0.28.2",
