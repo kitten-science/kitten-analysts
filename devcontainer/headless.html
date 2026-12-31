@@ -272,16 +272,10 @@
 		<div id="gamePageContainer">
 			<div id="topBar">
 				<div
-					style="
-            padding-left: 10px;
-            min-width: 0px;
-            max-width: 400px;
-            overflow: hidden;
-            text-overflow: ellipsis;
-          "
+					style="padding-left: 10px; min-width: 0px; max-width: 400px; overflow: hidden; text-overflow: ellipsis;"
 				>
 					<span class="gameTitle">Kittens Game </span>
-					<span style="font-size: small">
+					<span style="font-size: small;">
 						by
 						<a
 							href="http://kittensgame.com/"
@@ -293,19 +287,19 @@
 					</span>
 					<!--- a Dark Souls of incremental gaming -->
 
-					<a href="#" style="color: red">
+					<a href="#" style="color: red;">
 						<!-- nothing exceptional there so far -->
 					</a>
 
 					<span id="motd"> <!-- motd --></span>
 
-					<span style="font-size: small">
+					<span style="font-size: small;">
 						<a
 							href="http://kittensgame.com/alpha"
 							tabindex="0"
 							title="experimental, unstable"
 							target="_blank"
-							style="opacity: 0.6"
+							style="opacity: 0.6;"
 							>&alpha;</a
 						>
 						<a
@@ -327,10 +321,10 @@
 
 				<div
 					id="devPanel"
-					style="display: inline-block; padding-left: 15px; font-size: 14px"
+					style="display: inline-block; padding-left: 15px; font-size: 14px;"
 				>
 					<div id="devPanelFPS" onClick="gamePage.restartFPSCounters()"></div>
-					<div id="devPanelCheats" style="display: none">
+					<div id="devPanelCheats" style="display: none;">
 						<a href="#" onclick="gamePage.science.unlockAll();">All techs</a>
 						<a href="#" onclick="gamePage.workshop.unlockAll();"
 							>All upgrades</a
@@ -346,22 +340,25 @@
 				</div>
 
 				<div id="headerLinks">
-					<div id="headerToolbar" style="font-size: 12px; padding-top: 3px">
+					<div id="headerToolbar" style="font-size: 12px; padding-top: 3px;">
 						<!-- toolbar panel goes there -->
 					</div>
 					<span
 						id="autosaveTooltip"
-						style="padding-right: 15px; font-size: 12px; opacity: 0"
+						style="padding-right: 15px; font-size: 12px; opacity: 0;"
 						>autosaving...</span
 					>
 					<span
 						id="saveTooltip"
-						style="padding-right: 15px; font-size: 12px; opacity: 0"
+						style="padding-right: 15px; font-size: 12px; opacity: 0;"
 						>Saved!</span
 					>
 				</div>
 
-				<div class="links-block" style="padding-top: 3px; display: inline-flex">
+				<div
+					class="links-block"
+					style="padding-top: 3px; display: inline-flex;"
+				>
 					<a id="save-link" href="#" onclick="gamePage.saveUI();">Save</a>
 					|
 					<a id="options-link" href="#" onclick="$('#optionsDiv').toggle();"
@@ -371,7 +368,7 @@
 
 					<a id="reset-link" href="#" onclick="gamePage.reset();">Reset</a>
 					|
-					<span id="devModeButton" style="display: none"
+					<span id="devModeButton" style="display: none;"
 						><a href="#" id="devBtn" onclick="dev();">DEV</a>
 						|</span
 					>
@@ -381,7 +378,7 @@
 						id="getTheApp-link"
 						href="#"
 						onclick="gamePage.ui.displayAppDialog();"
-						style="font-weight: bold; color: #666"
+						style="font-weight: bold; color: #666;"
 						>Get the app</a
 					>
 					|
@@ -394,7 +391,7 @@
 						id="newVersion"
 						onClick="gamePage.reload();"
 						title="New version available!"
-						style="display: none"
+						style="display: none;"
 						>↻</a
 					>
 				</div>
@@ -402,7 +399,7 @@
 
 			<div id="loadingContainer">
 				<div class="content">
-					<span style="font-size: 18px"
+					<span style="font-size: 18px;"
 						><img
 							class="loader"
 							width="16"
@@ -416,22 +413,22 @@
 				</div>
 			</div>
 
-			<div id="game" style="display: none">
+			<div id="game" style="display: none;">
 				<div id="tooltip" class="button_tooltip"></div>
 
 				<!-- LEFT -->
-				<div id="leftColumn" class="column" style="vertical-align: top">
+				<div id="leftColumn" class="column" style="vertical-align: top;">
 					<div id="leftColumnViewport">Loading...</div>
 				</div>
 
 				<!-- MID -->
-				<div id="midColumn" style="vertical-align: top" class="column">
-					<div id="midColumnViewport" style="float: right; padding: 5px">
+				<div id="midColumn" style="vertical-align: top;" class="column">
+					<div id="midColumnViewport" style="float: right; padding: 5px;">
 						Loading...
 					</div>
-					<div id="gameContainerId" style="border: 1px solid gray">
+					<div id="gameContainerId" style="border: 1px solid gray;">
 						<span>Oops!</span>
-						<div id="gameContainerHelp" style="font-size: 150%">
+						<div id="gameContainerHelp" style="font-size: 150%;">
 							Looks like the game is not working. But don't worry.<br>
 							<ul>
 								<li>
@@ -456,13 +453,13 @@
 				<!-- RIGHT -->
 				<div id="rightColumn" class="column">
 					<div>
-						<span id="calendarSign" style="cursor: pointer"></span
-						><span id="calendarDiv" style="cursor: pointer">Calendar :V</span>
+						<span id="calendarSign" style="cursor: pointer;"></span
+						><span id="calendarDiv" style="cursor: pointer;">Calendar :V</span>
 						<a
 							id="dev_boostCalendar"
 							href="#"
 							onclick="dev_boostCalendar();"
-							style="display: none; text-decoration: none; position: relative; left: 5px"
+							style="display: none; text-decoration: none; position: relative; left: 5px;"
 							>&gt;&gt;&gt;</a
 						>
 					</div>
@@ -494,7 +491,7 @@
 						<div>
 							<div
 								class="console-intro"
-								style="padding-top: 10px; border-top: 1px solid gray"
+								style="padding-top: 10px; border-top: 1px solid gray;"
 							>
 								You are a kitten in a catnip forest.
 							</div>
@@ -504,7 +501,7 @@
 									>Clear log</a
 								>
 							</span>
-							<span id="logFiltersBlock" style="padding-top: 5px">
+							<span id="logFiltersBlock" style="padding-top: 5px;">
 								<a
 									id="logFiltersBlockText"
 									onclick="gamePage.toggleFilters();"
@@ -514,7 +511,7 @@
 							</span>
 							<a
 								id="pauseBtn"
-								style="font-size: 12px"
+								style="font-size: 12px;"
 								href="#"
 								title="Pause/unpause the game"
 								onclick="gamePage.togglePause();"
@@ -522,31 +519,31 @@
 							>
 							<a
 								id="undoBtn"
-								style="font-size: 12px"
+								style="font-size: 12px;"
 								href="#"
 								title="Undo the change"
 								onclick="gamePage.undo();"
 								>undo</a
 							>
 
-							<div id="logFilters" style="display: none"></div>
+							<div id="logFilters" style="display: none;"></div>
 						</div>
 						<div
 							id="gameLog"
-							style="overflow-y: scroll; padding-top: 10px; height: 100%; min-height: 100%"
+							style="overflow-y: scroll; padding-top: 10px; height: 100%; min-height: 100%;"
 						>
 							<!-- Log goes there -->
 						</div>
 					</div>
-					<div class="right-tab" id="rightTabQueue" style="display: none">
+					<div class="right-tab" id="rightTabQueue" style="display: none;">
 						<div id="queueViewport"></div>
 					</div>
-					<div class="right-tab" id="rightTabChat" style="display: none">
+					<div class="right-tab" id="rightTabChat" style="display: none;">
 						<div id="IRCChatInner">
 							<!--iframe-- src="https://kiwiirc.com/client/irc.canternet.org/?nick=kitten_?#kittensgame" style="border:0; width: 400px; height:800px;"></iframe-->
 							<iframe
 								id="kiwiirc_iframe"
-								style="border: 0; width: 400px; height: 800px"
+								style="border: 0; width: 400px; height: 800px;"
 							></iframe>
 						</div>
 					</div>
@@ -561,13 +558,13 @@
 				</div>
 			</div>
 
-			<div id="creditsDiv" style="display: none" class="dialog credits">
+			<div id="creditsDiv" style="display: none;" class="dialog credits">
 				<a
 					id="dialogClose"
 					class="close"
 					href="#"
 					onclick="$('#creditsDiv').hide();"
-					style="position: absolute; top: 10px; right: 15px"
+					style="position: absolute; top: 10px; right: 15px;"
 					>close</a
 				>
 				CSS themes: shrx, Kida, Volkeyrn (see top bar of each theme).<br>
@@ -635,13 +632,13 @@
 				And finally, my undying gratitude to Waraiko.
 			</div>
 
-			<div id="optionsDiv" style="display: none" class="dialog help">
+			<div id="optionsDiv" style="display: none;" class="dialog help">
 				<a
 					id="dialogClose"
 					href="#"
 					class="close"
 					onclick="gamePage.closeOptions()"
-					style="position: absolute; top: 10px; right: 15px"
+					style="position: absolute; top: 10px; right: 15px;"
 					>close</a
 				>
 
@@ -654,14 +651,14 @@
 					id="addTranslationLink"
 					target="_blank"
 					href="https://crowdin.com/project/kittensgame"
-					style="font-size: 14px"
+					style="font-size: 14px;"
 					>Translation portal</a
 				>
 				<a
 					id="languageApplyLink"
 					href="#"
 					onclick="gamePage.ui.applyLanguage()"
-					style="display: none; padding-left: 15px"
+					style="display: none; padding-left: 15px;"
 					>Apply changes</a
 				>
 				<br>
@@ -684,12 +681,12 @@
 					id="schemeRelock"
 					href="#"
 					onclick="gamePage.ui.relockSchemes()"
-					style="font-size: 14px"
+					style="font-size: 14px;"
 					>Relock schemes</a
 				>
 				<br>
 				<i
-					><span id="schemeTip" style="font-size: 70%"
+					><span id="schemeTip" style="font-size: 70%;"
 						>Schemes that you cannot select yet can be permanently unlocked by
 						specific actions.</span
 					></i
@@ -820,7 +817,7 @@
 					>More...</a
 				>
 				<!-- looks like a to niche option to occupy entire setting slot -->
-				<div class="optsExtra" style="display: none">
+				<div class="optsExtra" style="display: none;">
 					<input
 						id="noConfirm"
 						type="checkbox"
@@ -894,7 +891,7 @@
 						type="checkbox"
 						onclick="gamePage.opts.forceLZ = $('#forceLZ')[0].checked;"
 					>
-					<label id="optionForceLZ" for="forceLZ" style="font-size: 75%"
+					<label id="optionForceLZ" for="forceLZ" style="font-size: 75%;"
 						>Always compress in-memory save, in UTF-16
 						<i>(experimental)</i></label
 					>
@@ -907,7 +904,7 @@
 					<label
 						id="optionCompressSaveFile"
 						for="compressSaveFile"
-						style="font-size: 75%"
+						style="font-size: 75%;"
 						>Compress exported save file
 						<i
 							>(experimental)<br>
@@ -931,12 +928,12 @@
 					type="button"
 					value="Import"
 					onclick="$('#importData').val(''); $('#importDiv').show();"
-					style="margin-top: 10px"
+					style="margin-top: 10px;"
 				>
 				<br>
 			</div>
 
-			<div id="exportDiv" style="display: none" class="dialog help">
+			<div id="exportDiv" style="display: none;" class="dialog help">
 				<h1 id="exportTo">Export To:</h1>
 				<input
 					id="exportToDropbox"
@@ -956,13 +953,13 @@
 					onclick="gamePage.saveToFile(true);"
 					value="File (full name)"
 				>
-				<a id="download-link" target="_blank" style="display: none"></a>
+				<a id="download-link" target="_blank" style="display: none;"></a>
 				<br>
 				<h1 id="exportToText">Text Export:</h1>
 				<br>
 				<textarea
 					id="exportData"
-					style="width: 550px; height: 220px"
+					style="width: 550px; height: 220px;"
 					autocomplete="off"
 					autocorrect="off"
 					autocapitalize="off"
@@ -974,11 +971,11 @@
 					type="button"
 					value="Close"
 					onclick="$('#exportDiv').hide();"
-					style="margin-top: 10px"
+					style="margin-top: 10px;"
 				>
 			</div>
 
-			<div id="importDiv" style="display: none" class="dialog help">
+			<div id="importDiv" style="display: none;" class="dialog help">
 				<div id="importWarning">
 					Warning! Importing data will overwrite your current game data.
 				</div>
@@ -994,7 +991,7 @@
 				<br>
 				<textarea
 					id="importData"
-					style="width: 550px; height: 220px"
+					style="width: 550px; height: 220px;"
 					autocomplete="off"
 					autocorrect="off"
 					autocapitalize="off"
@@ -1006,23 +1003,23 @@
 					type="button"
 					value="Import"
 					onclick="gamePage.saveImport(); $('#importDiv').hide();"
-					style="margin-top: 10px"
+					style="margin-top: 10px;"
 				>
 				<input
 					id="cancelButton"
 					type="button"
 					value="Cancel"
 					onclick="$('#importDiv').hide();"
-					style="margin-top: 10px"
+					style="margin-top: 10px;"
 				>
 			</div>
 
-			<div id="appDiv" style="display: none" class="dialog help">
+			<div id="appDiv" style="display: none;" class="dialog help">
 				<a
 					id="dialogClose"
 					href="#"
 					class="close"
-					style="position: absolute; top: 10px; right: 15px"
+					style="position: absolute; top: 10px; right: 15px;"
 					>close</a
 				>
 
